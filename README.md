@@ -2,8 +2,8 @@
 
 > **Autonomous Mountain Highway Early-Warning & Coordinated Disaster Response System**  
 > Engineered by **Team Modulus**
-## > Team Leader **Sagar Pathak**
-## > Team Members Gopal Thakur, Ansh Kuliyal, Kajal Gupta, Aryan Jethuri
+## > Team Leader:: **Sagar Pathak**
+## > Team Members:   Gopal Thakur, Ansh Kuliyal, Kajal Gupta, Aryan Jethuri
 
 [![Expo SDK 58](https://img.shields.io/badge/Expo-SDK%2058.0.26-000020.svg?logo=expo&logoColor=white)](https://expo.dev/)
 [![React Native 0.88](https://img.shields.io/badge/React%20Native-0.88.1-61DAFB.svg?logo=react&logoColor=black)](https://reactnative.dev/)
