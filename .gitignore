@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+*/node_modules/
+*/**/node_modules/
+
+# Original legacy backup workspaces
+Lora/
+PahaadSaathi/
+
+# Environment files & secrets
+.env
+.env*.local
+*.env
+*/**/.env
+*.pem
+*.key
+
+# Build outputs & caches
+.expo/
+*/.expo/
+dist/
+*/dist/
+web-build/
+build/
+*/build/
+.cache/
+*.tsbuildinfo
+
+# OS & Editor
+.DS_Store
+*/.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large binary archives & media
+*.zip
+*.tar.gz
+*.mp4
+*.bak
+
+# Python caches
+__pycache__/
+*.pyc
+*/__pycache__/
+
+# Native iOS / Android builds
+ios/Pods/
+ios/build/
+android/.gradle/
+android/app/build/
